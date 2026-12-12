@@ -45,7 +45,7 @@ dl_ver() {
     dl "$app" "$ver" "$lchecksums" windows arm64 zip
 }
 
-for v in "${@:-2.39.5}"
+for v in "${@:-2.39.6}"
 do
     dl_ver coder "$v"
 done
