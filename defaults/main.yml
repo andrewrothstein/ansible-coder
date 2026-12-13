@@ -1,6 +1,6 @@
 ---
 # defaults file for coder
-coder_ver: 2.39.6
+coder_ver: 2.40.1
 coder_arch_map:
   aarch64: arm64
   x86_64: amd64
@@ -6200,3 +6200,35 @@ coder_checksums:
     windows_amd64: sha256:11b00d0658ee9551c9688f8791490ff2e9f3aa67bb8c32bdd0aea2e30d71bd20
     # https://github.com/coder/coder/releases/download/v2.39.6/coder_2.39.6_windows_arm64.zip
     windows_arm64: sha256:b0f3a439118c155730c7140727a4ca61e3ca9b438f4575f8a61dbe216016780c
+  # https://github.com/coder/coder/releases/download/v2.40.0/coder_2.40.0_checksums.txt
+  '2.40.0':
+    # https://github.com/coder/coder/releases/download/v2.40.0/coder_2.40.0_darwin_amd64.zip
+    darwin_amd64: sha256:9a0278b39f020819e6799e3f771e567234496bea0376b5fa282a735b1c0c365c
+    # https://github.com/coder/coder/releases/download/v2.40.0/coder_2.40.0_darwin_arm64.zip
+    darwin_arm64: sha256:7a150695e8c9b89efa48dbe9f4830760b9047e5d7e36b600a304274d2f32b90b
+    # https://github.com/coder/coder/releases/download/v2.40.0/coder_2.40.0_linux_amd64.tar.gz
+    linux_amd64: sha256:9c06db4a22260ecb3cea6aace490ec1bfb1a924d73c2a0bbe8eb085d697af30a
+    # https://github.com/coder/coder/releases/download/v2.40.0/coder_2.40.0_linux_arm64.tar.gz
+    linux_arm64: sha256:c40afa483f2853cdafcf73a5a1d1d40f0ca4343a5ffdf23dd145aed0a5f55cea
+    # https://github.com/coder/coder/releases/download/v2.40.0/coder_2.40.0_linux_armv7.tar.gz
+    linux_armv7: sha256:23a3db5b23cc5e9f233d33bb9e668447d5f55acc1f7b02bead3cbb6c75b0cec9
+    # https://github.com/coder/coder/releases/download/v2.40.0/coder_2.40.0_windows_amd64.zip
+    windows_amd64: sha256:84f21500e7a8b11b03cf77d1849e6cee413af2e2a18500493c5f9d47d7515a4a
+    # https://github.com/coder/coder/releases/download/v2.40.0/coder_2.40.0_windows_arm64.zip
+    windows_arm64: sha256:6c4654a9bc345b55583337e7f64feac2482222da4cb379b288a43c5176cbbde2
+  # https://github.com/coder/coder/releases/download/v2.40.1/coder_2.40.1_checksums.txt
+  '2.40.1':
+    # https://github.com/coder/coder/releases/download/v2.40.1/coder_2.40.1_darwin_amd64.zip
+    darwin_amd64: sha256:c4249c27d113343564b3beddf5a510f7f071fe052277d167d39c1d34c7396a07
+    # https://github.com/coder/coder/releases/download/v2.40.1/coder_2.40.1_darwin_arm64.zip
+    darwin_arm64: sha256:ca832ca4a393ae5badd56613ecf96b2b093291910ef1126452e400ec3d2b9754
+    # https://github.com/coder/coder/releases/download/v2.40.1/coder_2.40.1_linux_amd64.tar.gz
+    linux_amd64: sha256:904ed4ffd982218ba733e06f2a62af96d1d6675fbb8f5758cc24d15db1c53b5e
+    # https://github.com/coder/coder/releases/download/v2.40.1/coder_2.40.1_linux_arm64.tar.gz
+    linux_arm64: sha256:b82e1c54fbd62c48c369c2acd23c5b6e9de4080c581284eca58e847f425d6aa8
+    # https://github.com/coder/coder/releases/download/v2.40.1/coder_2.40.1_linux_armv7.tar.gz
+    linux_armv7: sha256:9d668d22ba06b601b59aae45d802b9a0e6b894735f4ee2a095e7c60001752cfa
+    # https://github.com/coder/coder/releases/download/v2.40.1/coder_2.40.1_windows_amd64.zip
+    windows_amd64: sha256:37388fd9bb8e54edb9f4a4963aae2ccb10db672116369c0e857c82bb6b185302
+    # https://github.com/coder/coder/releases/download/v2.40.1/coder_2.40.1_windows_arm64.zip
+    windows_arm64: sha256:fa7e6c55f8f372feedc5115a17add3da558590ad154c755c759ed119a275de9f
